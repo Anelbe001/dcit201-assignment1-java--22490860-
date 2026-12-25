@@ -1,4 +1,4 @@
- public class HourlyEmployee extends Employee {
+public class HourlyEmployee extends Employee {
     private double hourlyRate;
     private double hoursWorked;
 
