@@ -1,4 +1,4 @@
- public class CommissionEmployee extends Employee {
+public class CommissionEmployee extends Employee {
     private double salesTotal;
     private double commissionRate;
 
