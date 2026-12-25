@@ -1,4 +1,4 @@
-public class VipBus extends IntercityBus {
+ public class VipBus extends IntercityBus {
     private boolean hasWifi;
 
     public VipBus(String registrationNumber, int capacity, double baseFare, String company, boolean hasWifi) {
