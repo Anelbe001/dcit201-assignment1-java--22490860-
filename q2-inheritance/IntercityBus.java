@@ -1,4 +1,4 @@
-public class IntercityBus extends Vehicle {
+ public class IntercityBus extends Vehicle {
     private String company;
 
     public IntercityBus(String registrationNumber, int capacity, double baseFare, String company) {
