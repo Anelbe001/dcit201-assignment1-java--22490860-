@@ -1,4 +1,4 @@
-public class Trotro extends Vehicle {
+ public class Trotro extends Vehicle {
     private String route;
 
     public Trotro(String registrationNumber, int capacity, double baseFare, String route) {
