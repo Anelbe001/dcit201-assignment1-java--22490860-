@@ -1,4 +1,4 @@
-public class Payroll {
+ public class Payroll {
     public static double totalPayroll(Employee[] staff) {
         double total = 0.0;
         for (Employee e : staff) {
