@@ -1,4 +1,4 @@
-public class Taxi extends Vehicle {
+ public class Taxi extends Vehicle {
     private boolean airConditioned;
 
     public Taxi(String reg, double baseFare, boolean airConditioned) {
