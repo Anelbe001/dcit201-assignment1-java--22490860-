@@ -2,7 +2,7 @@
 
 - **Name:** Benjamin Adjei-Duah Nelson
 - **Student ID:** <22490860>
-- **Repository:** https://github.com/<your-username>/dcit201-assignment1-java-<22490860>
+- **Repository:** [https://github.com/<your-username>/dcit201-assignment1-java-<22490860>](https://github.com/Anelbe001/dcit201-assignment1-java--22490860-.git)
 
 ## How to Run Each Question
 - **Q1:** `cd q1-encapsulation && javac *.java && java WalletTest`
