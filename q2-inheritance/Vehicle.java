@@ -1,4 +1,4 @@
-public class Vehicle {
+ public class Vehicle {
     public static final double RATE_PER_KM = 1.50;
 
     private final String registrationNumber;

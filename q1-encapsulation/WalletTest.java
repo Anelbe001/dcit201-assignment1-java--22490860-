@@ -1,3 +1,4 @@
+
 public class WalletTest {
     public static void main(String[] args) {
         MoMoWallet w1 = new MoMoWallet("Ama Mensah", "0241234567", "1234");

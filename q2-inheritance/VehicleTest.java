@@ -1,4 +1,4 @@
-public class VehicleTest {
+ public class VehicleTest {
     public static void main(String[] args) {
         Vehicle[] fleet = {
                 new Trotro("GR-1234-24", 15, 5.0, "Madina - Circle"),
