@@ -170,4 +170,6 @@ public class Bad { public static void main(String[] a) { Notification n = new No
 `Notification` is a kind of thing: every notification has a recipient and a message (shared state), and shares the `send()` logic (shared code that is `final`). An abstract class can hold fields, a constructor and concrete methods, and a class can extend only one parent, so this fits. `Schedulable` is an ability that only some notifications have (SMS and Email, not Push). It has no state and is just a promise to provide `schedule()`. An interface can be added to any class, even unrelated ones, and a class can implement several interfaces, so `PushNotification` simply does not implement it.
 
 ---
+AI tool statement
 
+I used an AI tool (Claude, by Anthropic) to help produce the README text in this repository. 
