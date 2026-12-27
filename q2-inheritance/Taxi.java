@@ -1,4 +1,5 @@
- public class Taxi extends Vehicle {
+// Name: Benjamin Adjei-Duah Nelson | Student ID: <22490860> | Question 2
+public class Taxi extends Vehicle {
     private boolean airConditioned;
 
     public Taxi(String reg, double baseFare, boolean airConditioned) {
