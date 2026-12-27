@@ -1,4 +1,5 @@
- public class Intern extends Employee {
+// Name: Benjamin Adjei-Duah Nelson | Student ID: <22490860> | Question 3
+public class Intern extends Employee {
     public Intern(String name, String staffId) {
         super(name, staffId, 1200.0);
     }
