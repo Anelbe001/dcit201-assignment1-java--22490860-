@@ -1,4 +1,4 @@
-public class CommissionEmployee extends Employee {
+// Name: Benjamin Adjei-Duah Nelson | Student ID: <22490860> | Question 3public class CommissionEmployee extends Employee {
     private double salesTotal;
     private double commissionRate;
 
