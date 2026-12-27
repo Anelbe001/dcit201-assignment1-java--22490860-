@@ -1,4 +1,5 @@
- public class VipBus extends IntercityBus {
+// Name: Benjamin Adjei-Duah Nelson | Student ID: <22490860> | Question 2
+public class VipBus extends IntercityBus {
     private boolean hasWifi;
 
     public VipBus(String registrationNumber, int capacity, double baseFare, String company, boolean hasWifi) {
