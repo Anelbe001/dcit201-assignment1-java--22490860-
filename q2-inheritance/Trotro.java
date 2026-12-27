@@ -1,4 +1,4 @@
- public class Trotro extends Vehicle {
+// Name: Benjamin Adjei-Duah Nelson | Student ID: <22490860> | Question 2public class Trotro extends Vehicle {
     private String route;
 
     public Trotro(String registrationNumber, int capacity, double baseFare, String route) {
