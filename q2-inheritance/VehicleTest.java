@@ -1,4 +1,5 @@
- public class VehicleTest {
+// Name: Benjamin Adjei-Duah Nelson | Student ID: <22490860> | Question 2
+public class VehicleTest {
     public static void main(String[] args) {
         Vehicle[] fleet = {
                 new Trotro("GR-1234-24", 15, 5.0, "Madina - Circle"),
