@@ -1,4 +1,4 @@
- public class Employee {
+// Name: Benjamin Adjei-Duah Nelson | Student ID: <22490860> | Question 3public class Employee {
     private String name;
     private String staffId;
     private double monthlySalary;
