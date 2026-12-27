@@ -1,4 +1,5 @@
- public class HourlyEmployee extends Employee {
+// Name: Benjamin Adjei-Duah Nelson | Student ID: <22490860> | Question 3
+public class HourlyEmployee extends Employee {
     private double hourlyRate;
     private double hoursWorked;
 
