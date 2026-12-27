@@ -1,6 +1,8 @@
 import java.util.ArrayList;
 import java.util.List;
 
+// Name: Benjamin Adjei-Duah Nelson | Student ID: <22490860> | Question 4
+
 public class NotificationService {
     private List<Notification> notifications = new ArrayList<>();
 
