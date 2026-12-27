@@ -1,3 +1,4 @@
+// Name: Benjamin Adjei-Duah Nelson | Student ID: <22490860> | Question 4
 public class EmailNotification extends Notification implements Schedulable {
     public EmailNotification(String recipient, String message) {
         super(recipient, message);
