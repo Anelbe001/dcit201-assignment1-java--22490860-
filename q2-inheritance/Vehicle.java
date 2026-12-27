@@ -1,4 +1,4 @@
- public class Vehicle {
+// Name: Benjamin Adjei-Duah Nelson | Student ID: <22490860> | Question 2
     public static final double RATE_PER_KM = 1.50;
 
     private final String registrationNumber;
