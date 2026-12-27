@@ -1,4 +1,5 @@
- public class Payroll {
+// Name: Benjamin Adjei-Duah Nelson | Student ID: <22490860> | Question 3
+public class Payroll {
     public static double totalPayroll(Employee[] staff) {
         double total = 0.0;
         for (Employee e : staff) {
